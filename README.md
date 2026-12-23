@@ -37,7 +37,7 @@ School of Computer Science and Engineering
 |:-:|---|---|:-:|
 | 1 | 🏛️ **Travel Information Page** | Headings, lists, text formatting, comments | [Open](practical1.html) |
 | 2 | 📝 **Event Registration Form** | Input types, labels, required validation | [Open](practical2.html) |
-| 3 | 🎨 **Responsive Course Page** | External CSS, Flexbox, hover, media query | [Open](./practical-3) |
+| 3 | 🎨 **Responsive Course Page** | External CSS, Flexbox, hover, media query | [Open](practical3.html)( |
 | 4 | 🧮 **Interactive Calculator** | Functions, conditions, events, DOM | [Open](./practical-4) |
 | 5 | 🚀 **College Event Website** | Folder structure, images, GitHub Pages | [Open](./practical-5) |
 
