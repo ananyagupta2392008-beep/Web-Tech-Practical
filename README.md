@@ -39,7 +39,7 @@ School of Computer Science and Engineering
 | 2 | 📝 **Event Registration Form** | Input types, labels, required validation | [Open](practical2.html) |
 | 3 | 🎨 **Responsive Course Page** | External CSS, Flexbox, hover, media query | [Open](practical3.html)(practical.css)|
 | 4 | 🧮 **Interactive Calculator** | Functions, conditions, events, DOM | [Open](practical4.html)(practical.js) |
-| 5 | 🚀 **College Event Website** | Folder structure, images, GitHub Pages | [Open](practical5.html)( |
+| 5 | 🚀 **College Event Website** | Folder structure, images, GitHub Pages | [Open](practical5.html)(practical.css) |
 
 ## 🔗 Live website
 
