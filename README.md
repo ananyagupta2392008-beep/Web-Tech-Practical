@@ -26,8 +26,8 @@ School of Computer Science and Engineering
 
 | Field | Detail |
 |---|---|
-| **Name** | Your Name |
-| **Roll No** | Your Roll Number |
+| **Name** | Ananya Gupta |
+| **Roll No** | RU-26-02273 |
 | **Course** | Web Development: HTML, CSS, and JavaScript |
 | **Course code** | RU-100-01-00002-V2 |
 
@@ -35,8 +35,8 @@ School of Computer Science and Engineering
 
 | # | Practical | What it shows | Code |
 |:-:|---|---|:-:|
-| 1 | 🏛️ **Travel Information Page** | Headings, lists, text formatting, comments | [Open](./practical-1) |
-| 2 | 📝 **Event Registration Form** | Input types, labels, required validation | [Open](./practical-2) |
+| 1 | 🏛️ **Travel Information Page** | Headings, lists, text formatting, comments | [Open](practical1.html) |
+| 2 | 📝 **Event Registration Form** | Input types, labels, required validation | [Open]() |
 | 3 | 🎨 **Responsive Course Page** | External CSS, Flexbox, hover, media query | [Open](./practical-3) |
 | 4 | 🧮 **Interactive Calculator** | Functions, conditions, events, DOM | [Open](./practical-4) |
 | 5 | 🚀 **College Event Website** | Folder structure, images, GitHub Pages | [Open](./practical-5) |
